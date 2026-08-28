@@ -25,7 +25,7 @@ export default function Details() {
             التاريخ
           </p>
           <p className="font-heading text-charcoal text-2xl md:text-3xl font-bold">
-            الثلاثاء، ٩ سبتمبر
+            الأربعاء، ٩ سبتمبر
           </p>
           <p className="font-body text-charcoal-soft text-base mt-1">
             2026
