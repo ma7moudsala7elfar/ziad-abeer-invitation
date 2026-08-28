@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+ * Design System — Engagement Invitation
+ * Inspired by: Cartier / Tiffany wedding stationery
+ *
+ * Philosophy: Let whitespace and typography do the work.
+ *             No emoji. No gradients. No shadows. No noise.
+ *             Think: a calligrapher's ink on ivory paper.
+ */
+
+@theme {
+  --color-ivory: #FEFCF9;
+  --color-ivory-warm: #F8F3ED;
+  --color-charcoal: #3D2B2B;
+  --color-charcoal-soft: #5C4545;
+  --color-taupe: #8C7A6B;
+  --color-gold: #B89B5E;
+  --color-gold-faint: #D4C5A0;
+  --color-gold-deep: #8A7034;
+  --color-rose-mist: #F0E6E0;
+  --color-border: #E5DDD4;
+
+  --font-heading: 'Amiri', serif;
+  --font-body: 'Cairo', sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-body);
+    direction: rtl;
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-ivory); }
+::-webkit-scrollbar-thumb { background: var(--color-gold-faint); border-radius: 3px; }
+
+/* A single thin line ornament — the only decorative element we need */
+.ornament-line {
+  width: 3rem;
+  height: 1px;
+  background-color: var(--color-gold);
+  margin: 0 auto;
+}
+
+/* Gold text — flat, no gradient, just the color */
+.text-gold {
+  color: var(--color-gold);
+}
